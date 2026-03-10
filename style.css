@@ -1,0 +1,260 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#FFFBF1;
+color:#333;
+line-height:1.6;
+}
+
+
+
+/* HERO */
+
+.hero{
+height:100vh;
+background:url("../img/banner.png") center/cover no-repeat;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+}
+
+.hero-content{
+background:rgba(255,255,255,0.85);
+padding:40px;
+border-radius:15px;
+box-shadow:0 10px 30px rgba(0,0,0,0.1);
+}
+
+.hero h1{
+font-size:3rem;
+color:#E36A6A;
+}
+
+.hero h2{
+margin:10px 0;
+}
+
+
+
+/* BOTONES */
+
+.btn{
+display:inline-block;
+padding:12px 25px;
+border-radius:25px;
+text-decoration:none;
+font-weight:bold;
+margin:5px;
+transition:0.3s;
+}
+
+.primary{
+background:#E36A6A;
+color:white;
+}
+
+.primary:hover{
+background:#d45555;
+transform:translateY(-3px);
+}
+
+.secondary{
+background:#FFF2D0;
+color:#333;
+}
+
+.secondary:hover{
+background:#FFB2B2;
+transform:translateY(-3px);
+}
+
+
+
+/* HISTORIA */
+
+.historia{
+padding:80px 10%;
+text-align:center;
+max-width:900px;
+margin:auto;
+}
+
+
+
+/* PRODUCTO */
+
+.producto{
+padding:80px 10%;
+}
+
+.producto-container{
+display:flex;
+align-items:center;
+gap:50px;
+flex-wrap:wrap;
+}
+
+.producto-img img{
+width:100%;
+max-width:400px;
+border-radius:15px;
+box-shadow:0 10px 25px rgba(0,0,0,0.1);
+}
+
+.producto-info{
+flex:1;
+}
+
+.features{
+display:flex;
+gap:20px;
+margin-top:20px;
+flex-wrap:wrap;
+}
+
+.feature{
+background:#FFF2D0;
+padding:20px;
+border-radius:10px;
+flex:1;
+min-width:150px;
+text-align:center;
+box-shadow:0 5px 15px rgba(0,0,0,0.08);
+}
+
+
+
+/* BANNER PRODUCTO */
+
+.banner-producto{
+background:#FFB2B2;
+padding:80px 10%;
+text-align:center;
+color:white;
+}
+
+
+
+/* VIDEO */
+
+.video-section{
+padding:80px 10%;
+text-align:center;
+background:white;
+}
+
+.video-container{
+max-width:800px;
+margin:auto;
+}
+
+video{
+width:100%;
+border-radius:15px;
+box-shadow:0 10px 25px rgba(0,0,0,0.1);
+}
+
+
+
+/* BENEFICIOS */
+
+.beneficios{
+padding:80px 10%;
+text-align:center;
+}
+
+.beneficios-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:30px;
+margin-top:30px;
+}
+
+.beneficio{
+background:#FFF2D0;
+padding:25px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.08);
+}
+
+
+
+/* COMPRA */
+
+.comprar{
+padding:80px 10%;
+text-align:center;
+}
+
+.precio{
+font-size:2.5rem;
+font-weight:bold;
+color:#E36A6A;
+margin:20px 0;
+}
+
+
+
+/* REDES */
+
+.redes{
+background:#FFF2D0;
+padding:60px;
+text-align:center;
+}
+
+.redes-links a{
+margin:10px;
+text-decoration:none;
+font-weight:bold;
+color:#E36A6A;
+}
+
+
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:20px;
+background:#FFF2D0;
+}
+
+
+
+/* ANIMACIONES SCROLL */
+
+section{
+opacity:0;
+transform:translateY(40px);
+transition:1s;
+}
+
+section.show{
+opacity:1;
+transform:translateY(0);
+}
+
+
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:2rem;
+}
+
+.producto-container{
+flex-direction:column;
+text-align:center;
+}
+
+}

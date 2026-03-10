@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>AeroSphere | Viaja Inteligente</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+
+<!-- HERO SECTION -->
+
+<header class="hero">
+
+<div class="hero-content">
+
+<h1>AeroSphere</h1>
+
+<h2>Viajar nunca fue tan fácil</h2>
+
+<p>
+La esfera inteligente que te guía, traduce y descubre el mundo contigo.
+</p>
+
+<div class="hero-buttons">
+
+<a href="#comprar" class="btn primary">Comprar ahora</a>
+<a href="#descripcion" class="btn secondary">Ver más</a>
+
+</div>
+
+</div>
+
+</header>
+
+
+
+<!-- HISTORIA -->
+
+<section class="historia">
+
+<div class="container">
+
+<h2>Cómo nació AeroSphere</h2>
+
+<p>
+AeroNova nació cuando un grupo de jóvenes viajeros e ingenieros se dieron cuenta
+de algo: viajar debería ser emocionante, no complicado.
+</p>
+
+<p>
+Después de perderse varias veces en ciudades desconocidas, enfrentar idiomas
+que no entendían y pasar horas planeando rutas, decidieron crear una tecnología
+que hiciera los viajes más simples.
+</p>
+
+<p>
+Así nació AeroSphere, una esfera inteligente diseñada para convertirse
+en el compañero perfecto de cualquier viajero.
+</p>
+
+</div>
+
+</section>
+
+
+
+<!-- DESCRIPCIÓN PRODUCTO -->
+
+<section id="descripcion" class="producto">
+
+<div class="producto-container">
+
+<div class="producto-img">
+
+<img src="img/producto.png" alt="AeroSphere">
+
+</div>
+
+
+<div class="producto-info">
+
+<h2>Tu guía inteligente de viaje</h2>
+
+<p>
+AeroSphere es un gadget del tamaño de una pequeña esfera que llevas contigo
+cuando viajas.
+</p>
+
+<p>
+Dentro tiene inteligencia artificial, sensores y conexión global.
+Cuando llegas a un lugar nuevo proyecta un mapa holográfico 3D del sitio.
+</p>
+
+<p>
+También traduce conversaciones en tiempo real y te recomienda lugares
+según tus gustos.
+</p>
+
+<div class="features">
+
+<div class="feature">
+<span>🌍</span>
+<h3>Mapa 3D</h3>
+<p>Proyección holográfica del lugar.</p>
+</div>
+
+<div class="feature">
+<span>🗣</span>
+<h3>Traducción</h3>
+<p>Comunicación sin barreras.</p>
+</div>
+
+<div class="feature">
+<span>🧭</span>
+<h3>Exploración</h3>
+<p>Descubre lugares increíbles.</p>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- BANNER PRODUCTO -->
+
+<section class="banner-producto">
+
+<div class="banner-content">
+
+<h2>Explora el mundo sin perderte</h2>
+
+<p>
+AeroSphere combina inteligencia artificial, mapas, traducción
+y descubrimiento de lugares en un solo dispositivo.
+</p>
+
+<a href="#comprar" class="btn primary">Quiero uno</a>
+
+</div>
+
+</section>
+
+
+
+<!-- VIDEO -->
+
+<section class="video-section">
+
+<h2>Mira AeroSphere en acción</h2>
+
+<div class="video-container">
+
+<video controls>
+
+<source src="video/promo.mp4" type="video/mp4">
+
+</video>
+
+</div>
+
+<p class="video-text">
+La nueva forma de viajar ya está aquí.
+</p>
+
+</section>
+
+
+
+<!-- BENEFICIOS -->
+
+<section class="beneficios">
+
+<h2>Por qué AeroSphere es revolucionario</h2>
+
+<div class="beneficios-grid">
+
+<div class="beneficio">
+<h3>Todo en uno</h3>
+<p>Mapa, traductor, guía y asistente de viaje.</p>
+</div>
+
+<div class="beneficio">
+<h3>Exploración personalizada</h3>
+<p>Recomendaciones basadas en tus gustos.</p>
+</div>
+
+<div class="beneficio">
+<h3>Viaja con confianza</h3>
+<p>Nunca más te perderás en un lugar nuevo.</p>
+</div>
+
+<div class="beneficio">
+<h3>Tecnología avanzada</h3>
+<p>IA, sensores y conexión global.</p>
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- COMPRA -->
+
+<section id="comprar" class="comprar">
+
+<h2>Consigue tu AeroSphere</h2>
+
+<p class="precio">1,000 USD</p>
+
+<p>
+El compañero perfecto para cualquier aventura.
+</p>
+
+<div class="botones-compra">
+
+<a href="https://wa.me/527352816621" class="btn primary">Comprar ahora</a>
+
+<a href="mailto:linette.phh@gmail.com" class="btn secondary">Contactar</a>
+
+</div>
+
+</section>
+
+
+
+<!-- REDES -->
+
+<section class="redes">
+
+<h2>Síguenos</h2>
+
+<p>Descubre más sobre AeroSphere</p>
+
+<div class="redes-links">
+
+<a href="https://wa.me/527352816621">WhatsApp</a>
+
+<a href="https://instagram.com/linttxw">Instagram</a>
+
+<a href="mailto:linette.phh@gmail.com">Correo</a>
+
+</div>
+
+</section>
+
+
+
+<footer>
+
+<p>© 2026 AeroNova — AeroSphere</p>
+
+</footer>
+
+
+
+<script>
+
+const sections = document.querySelectorAll("section");
+
+window.addEventListener("scroll", () => {
+
+sections.forEach(section => {
+
+const top = window.scrollY;
+const offset = section.offsetTop - 400;
+
+if(top > offset){
+section.classList.add("show");
+}
+
+});
+
+});
+
+</script>
+
+
+</body>
+</html>
